@@ -85,13 +85,13 @@ _[Content from https://passkeys.dev/docs/use-cases/bootstrapping/#opting-the-use
 * Call to `navigator.credentials.create` (with the registration options)
 * Explanation of what happens (maybe also a GIF?)
 
-##### 4. Complete onboarding
+#### 4. Finalize onboarding on the server
 
 * Send response back to the server
 * Server to verify the server data and persists the public key
 * Notify the user that passkey registration was successful - and redirect them to the next page
 
-##### Summary
+#### Summary
 
 * Summarize this page - and what we did.
 * Next: [Learn how to accept passkeys on sign-in](#signing-in-with-passkeys)
